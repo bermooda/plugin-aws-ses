@@ -28,5 +28,15 @@
         "type": "password"
       }
     ]
-  }
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bermooda/plugin-aws-ses.git"
+  },
+  "homepage": "https://github.com/bermooda/plugin-aws-ses",
+  "bugs": "https://github.com/bermooda/plugin-aws-ses/issues"
 }
